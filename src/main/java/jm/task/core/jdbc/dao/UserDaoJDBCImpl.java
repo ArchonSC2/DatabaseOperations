@@ -3,7 +3,6 @@ package jm.task.core.jdbc.dao;
 import jm.task.core.jdbc.model.User;
 import jm.task.core.jdbc.util.Util;
 
-import javax.management.Query;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
@@ -50,7 +49,6 @@ try(Connection conn = Util.getConnection();
             pstmt.setByte(3, age);
             pstmt.executeUpdate();
 
-            System.out.println("User with name - " + name + " added to the database");
         } catch (SQLException e) {
             e.printStackTrace();
         }

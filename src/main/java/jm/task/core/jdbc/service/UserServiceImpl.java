@@ -42,3 +42,5 @@ userDao.removeUserById(id);
 userDao.cleanUsersTable();
     }
 }
+
+//DAO data access object
